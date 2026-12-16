@@ -1,3 +1,11 @@
+# [3.10.0](https://github.com/yajra/pdo-via-oci8/compare/v3.9.0...v3.10.0) (2026-12-16)
+
+
+### Features
+
+* add support for returning blobs as streams ([d0a4372](https://github.com/yajra/pdo-via-oci8/commit/d0a4372802bc7b557c929a827f2cba0f3f5a0838))
+* **ci:** add php 8.6 to continuous integration ([d09f067](https://github.com/yajra/pdo-via-oci8/commit/d09f067033240b856f6a14f2cb64c157750f9bf4))
+
 # [3.9.0](https://github.com/yajra/pdo-via-oci8/compare/v3.8.0...v3.9.0) (2026-11-13)
 
 
